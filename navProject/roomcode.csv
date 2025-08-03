@@ -1,0 +1,57 @@
+Room_Code,x,y, Block,Floor
+AGSO.1,581,236px,A,G
+AGSO.2,634,236px,A,G
+AGSO.3,704,236px,A,G
+AGSO.4,761,236px,A,G
+AGSO.5,815,236px,A,G
+AGSO.6,634,73px,A,G
+Staff Kitchen AG,779,73px,A,G
+AG.01,82,239px,A,G
+AG.02,230,239px,A,G
+AG.03,82,66px,A,G
+AG.04,230,66px,A,G
+A1.05,92,240px,A,1
+A1.06,227,240px,A,1
+A1.07,92,67px,A,1
+A1.08,227,67px,A,1
+A1.09,341,64px,A,1
+A1.10,393,64px,A,1
+A1.11,448,64px,A,1
+A1.12,518,64px,A,1
+A1.13,638,233px,A,1
+A1.14,638,61px,A,1
+Men's Restroom  A1,783,86px,A,1
+Women's Restroom  A1,783,231px,A,1
+A2.15,92,261px,A,2
+A2.16,221,261px,A,2
+A2.17,92,89px,A,2
+A2.18,221,89px,A,2
+A2.19,369,89px,A,2
+A2.20,492,89px,A,2
+A2.21,630,89px,A,2
+A2.22,770,89px,A,2
+A2.23,770,262px,A,2
+A2.24,630,262px,A,2
+Staff Men's Restroom BG,50,85px,B,G
+Staff Women's Restroom BG,116,85px,B,G
+BGSO.1,53,260px,B,G
+BGSO.2,116,260px,B,G
+BGSO.3,186,89px,B,G
+BGSO.4,248,89px,B,G
+BGSO.5,321,89px,B,G
+BGSO.6,450,120px,B,G
+Staff Kitchen BG,277,250px,B,G
+Kitchen BG,461,255px,B,G
+Cafeteria BG,4450,507px,B,G
+B1.01,92,576px,B,1
+B1.02,241,576px,B,1
+B1.03,429,135px,B,1
+B1.04,151,110px,B,1
+Men's Restroom B1,447,356px,B,1
+Women's Restroom B1,447,573px,B,1
+B2.05,79,533px,B,2
+B2.06,226,533px,B,2
+B2.07,423,533px,B,2
+B2.08,463,341px,B,2
+B2.09,422,107px,B,2
+B2.10,167,107px,B,2
